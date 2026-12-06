@@ -1,0 +1,231 @@
+OPEN DESIGN QUESTIONS
+Page numbers (p..) refer to the Great Helm 0.4.0 playtest rulebook; see AGENTS.md for how to look them up in rules/text_raw.txt.
+Write answers under each question.
+
+
+TURN ORDER
+
+1. Three sides in one play area (2 ork players + DM NPCs).
+   The book has no turn order for three sides in one play area. It only says all players roll together and step down through the initiative steps together (p136).
+   Suggestion: within each step, turns rotate Ork player A, Ork player B, NPCs. Anyone without a die in that step is skipped. The most-6s rule (p12) decides who opens.
+   Answer: consider this solved, we have a working homebrew rule here
+
+2. Ork squads: how many models each, what armor, and what damage limit?
+   This sets the number of initiative dice (1 + models, min 3) and how deadly everything is.
+   Answer: both have 1 boss and 4 goons. since action dice are fun: 1 base, 1 per goon, 2 per boss, so they will have 7 dice each, when at full strength (add this as a note to the ork kit file, i consider the "boss is worth 2" a passive bonus. they will also have 2 extra hp. I will want to do the same for the 3 npc factions, to give them character)
+
+3. Should "one ranged attack per model per round" (p36) stay?
+   The dakka! dakka! dakka! boon reads as if extra shots are normal.
+   Answer: good hint, no, that rule will be homebrewed away (please add that to the rules adjustments as a note)
+
+4. Should "no shooting at enemies in base contact with your own model" (p36) stay?
+   Blast weapons make shooting into melee interesting.
+   Answer: I'd like to keep that, meele and positioning should stay interesting
+
+
+RANGED AND DEFENSE
+
+5. Return Fire "negates up to 1 damage", but a defender who wins a clash normally takes no damage at all.
+   Does an Aimed Shot (2 damage) still deal 1 when Return Fire wins?
+   Does Return Fire need a ranged weapon, line of sight, and no base contact?
+   Answer: it should not negate all dmg, that is supposed to be the trade off. no other requirements to keep it simple (but add this as a note to return fire)
+
+6. Taking cover gives "+1 for anything between".
+   Is that a flat +1, or +1 per model or terrain piece?
+   Can the defender's own allies count as "between" and take the 4+ hits?
+   Answer: +1 per and yes. they are orcs. friendly fire is on brand
+
+7. Is Taking cover meant to replace both shield blocks against shooting and terrain cover from defensible/barricade terrain (p36, p50)?
+   Answer: yes, i wanted to flesh out the defender options vs ranged. in the base rule set ranged is a bit dull
+
+8. Does "automatic damage" mean no armor roll? (Assumed yes.)
+   Answer: yes
+
+9. The "behind" keyword needs facing, and Great Helm models have none (p16, p36).
+   A facing rule is needed. Suggestion: a model faces the way it was placed and may turn freely at the end of its own move.
+   Answer: model based, face of the model -> facing. but the fact that a mini cannot be turned without moving is a good hint for the rules adjustments
+
+10. Ranged Bash (suppressive fire): does it need a ranged weapon and line of sight?
+    Does it use up that model's one ranged attack for the round?
+    Answer: yes and yes, no to one ranged attack, see above
+
+
+LOOT AND RIVALRY
+
+11. Is the Big Boss score all loot from both players combined, with personal loot deciding the rivalry?
+    How much loot is each marker worth (the Share or Grab table implies 2)?
+    How many loot markers per area? (A 0-20 scale suggests about 10 markers in total.)
+    Answer: yes, big boss score is combined, one loot marker is worth 2, there will be 8 markers, giving up to 16 points, one big endboss robot worth 4
+
+12. What does a "4+ boon upgrade" do? Does it swap one drawn common boon for an epic one?
+    Is the Gork or Mork table chosen, random, or fixed per player?
+    Answer: there is common as base and epic (gork or mork, they are basically just flavor dif) boons on upgrade. all boons are chosen at random. common boons with exist more than once. I am printing cards for them. planning 4x each common, 1x each gork/mork
+
+13. How does the draft from 3 boons work?
+    On share/share, does each player pick one and the third get discarded?
+    On grab/grab, does the clash winner take 2 and the loser 1?
+    Answer: looter triggers event, 3 random commons are drawn, looter upgrade rolls, then share/grab game starts with the 3 boons known. on grab/grab right now the winner gets one loot and the loser gets 1 boon. but this is something I want an opinion on. i find it difficult to make grab intresting enough for someone to go for it
+
+14. Grab/grab "naked clash": does that mean no bonuses at all (no momentum, weapons, items, outnumbering)?
+    Which model takes the 1 damage: the looter, or the other player's nearest ork?
+    Answer: yes no bonuses, no always the bosses
+
+15. Is the Loot action the Interact action (spend a 1 die, not in base contact, p35)?
+    Answer: yes, interact
+
+16. Fleeing: is it per model off a table edge, or the whole team at once?
+    Is loot lost when the model carrying it dies?
+    Does "at least one orc survives" mean per player or across both squads?
+    Answer: loot cannot be lost, as long as one orc manages to reach the edge of the battlefield on its own strength they will get an end score
+
+
+BOONS
+
+17. Is there a maximum number of boons per model?
+    Are boons lost when the model dies?
+    Do boons carry over between the 3 areas?
+    Answer: no,yes,yes
+
+18. quick lootin', cleva choppa and dirty trick have no frequency limit (once per round / once per battle / passive), so as written they work on every die. Is that intended?
+    Answer: yes, they have a draw back
+
+19. In dirty trick, is the "enemy player" the rival ork player or the DM's NPC dice?
+    Answer: npc dice, your coop partner is not an enemy player
+
+20. cruisin' for a bruisin': +2 damage turns a hip shot that hits on a 2-5 armor roll into 3 damage, which kills outright at a damage limit of 3.
+    Intended, or should it be +1?
+    Answer: yes, i want it to be deadly (also has a draw back with +1 to dmg taken)
+
+21. Clean-up in BOONS.md:
+    - dakka! dakka! dakka! appears twice (once above the Gork table, once in it).
+    - Lootin' time (common) and lootin' freek (epic) overlap.
+    - The lootin' freek text is garbled ("you squats upgrade rolls are improved by 1").
+    - Humie Med Kit says "hp", while the rules count damage against a damage limit. Pick one term.
+    Answer: might have seen an old version, cleaned up dakka dakka already; overlap is intentional, epic is just a better version; cleaned up; cleaned up
+
+
+WEAPON KITS
+
+22. NPC KIT.md is an exact copy of ORC KIT.md, so the enemy kits still need writing.
+    Which Kill Team faction (Death Korps, Hunter Clade, Novitiates) goes in which area?
+    Answer: placehodler file, deleted copied content
+
+23. Tankhammer has two profiles (detonate and bash). Do players choose per attack?
+    Is detonate single-use, as in Kill Team?
+    Answer: yes and now it is, add that note
+
+24. The ork weapons have no drawbacks, while core weapons do (for example "cannot riposte defense", p40-41). Is that intended?
+    Answer: yes, they will be pretty normal stat lines but will have to go against roughly 6,12 and 10 npcs in the 3 areas. I want them a bit ... op
+
+
+CHEAT SHEETS
+
+25. Which format for game day: printable A4 (an HTML page printed to PDF), or plain markdown in the repo?
+    Planned sheets:
+    - Player card: round flow, sci-fi action list, clash steps, melee and ranged defenses, armor and courage tables, keywords.
+    - Ork kit and boon reference.
+    - Loot card: the Loot action, the Share or Grab table, and the Big Boss scale.
+    - DM sheet: enemy AI priorities (p144-146) plus one stat block per area faction.
+    Answer: not so fast, before we do this I want you to complete more stuff here, lets talk
+
+
+=====================================================================
+ROUND 2
+Follow-ups from the round 1 answers. Numbering continues.
+
+
+SETUP AND TURN ORDER
+
+26. Your homebrew turn order for three sides (question 1) isn't written down anywhere yet. Please add it to RULE ADJUSTMENTS.md (or here) so it can go on the player card.
+    Answer:
+
+27. In the core rules (p10), "allies" are only the models you control, so your coop partner's orks are neither allies nor enemies.
+    This affects outnumbering (p22), battle cry (p35), courage difficulty and bonuses (p28), the "no shooting at an enemy in base contact with an ally" rule (p36), and Taking cover friendly fire.
+    Suggestion: both ork squads count as allies for all rules; "squad mate" in boons means your own squad only.
+    Answer:
+
+28. Goons: what armor and what base max hp? (The boss is the goon value + 2.) The core default is heavy armor and 3 hp.
+    Answer:
+
+29. The core rules give a minimum of 3 initiative dice (p12). Keep it? It only matters once the boss is dead.
+    Answer:
+
+30. When a boss dies, who plays Share or Grab and takes the naked clash damage?
+    Suggestion: orky promotion; the player names a surviving goon as the new boss for Share or Grab (no extra dice or hp).
+    Answer:
+
+
+AREAS
+
+31. Which faction goes in which area, and in what order (you mentioned 6 / 12 / 10 NPCs)? Where does the endboss robot appear?
+    Answer:
+
+32. What carries over between areas: damage, momentum, the used Tankhammer detonate, used items?
+    Do "once per battle" boons recharge each area, or only once per mission?
+    Answer:
+
+33. Fleeing: does an ork that leaves over an edge leave the mission for good while the others play on?
+    After area 3 is cleared, do survivors still have to walk off an edge to score?
+    Does "on its own strength" mean by its own move action only (not bashed or dodged off)?
+    Answer:
+
+34. Is an area cleared when all its NPCs are removed? Can orks move on to the next area before that?
+    Answer:
+
+
+LOOT AND BOONS
+
+35. On an upgrade, which of the 3 drawn commons is replaced by a random epic: the looter's choice, or random?
+    Are Gork and Mork shuffled into one epic deck?
+    Answer:
+
+36. With 3 boons and 2 players: does the first picker get 2 (pick order A, B, A), or does each get one and the third is discarded?
+    Answer:
+
+37. Endboss robot (4 loot): does it use Share or Grab with doubled values (2 each / grabber 4 / grab-grab winner 2)? How many boons does it give?
+    Answer:
+
+38. Big Boss tiers: pure flavor, or do they come with rewards or consequences?
+    Answer:
+
+39. With 4 copies of each common, the same boon will come up twice. Can one model stack it (e.g. toughen up twice)?
+    Answer:
+
+40. What does the rivalry winner (most personal loot) actually get? See 41.
+    Answer:
+
+41. Making grab interesting (you asked for an opinion in 13).
+    As written it's a game of chicken, which is the right shape: grabbing pays off when the other player shares, and grab/grab is bad for both. The problem is that the payoff for grabbing is small:
+    - Personal loot has no use. It only decides the rivalry, and the rivalry has no prize. So grab vs share earns +1 point of nothing plus the first boon pick.
+    - Grab/grab is a team loss: it burns 1 loot from the Big Boss score, 2 boons, and 1 damage on a boss (your 2-dice model). In a coop game that cost feels much bigger than the reward.
+    Proposals, pick any:
+    a) Give personal loot a use (strongest fix). Between areas each player may spend personal loot, e.g. 2 loot = draw a common boon, or remove 1 damage. Spent loot is also gone from the Big Boss score, so it's personal power now against team score later.
+       Lighter version: a concrete rivalry prize, e.g. the winner keeps one boon for the next game or names the next mission.
+    b) Sweeten grab vs share: the grabber takes both loot and the first two boon picks; the sharer gets the leftover boon. Being grabbed now stings.
+    c) Grudge token: a player who shares while the other grabs gets a grudge token, spent in any later naked clash for +2. A grab now becomes risky later, which gives bluffing across the whole run.
+    Whatever you pick, keep grab/grab worse on average than being grabbed. Otherwise grabbing is always right and every loot event becomes a coin flip. Your current grab/grab (winner 1 loot, loser 1 boon + damage) still holds that together with b).
+    The endboss robot (4 loot, last event) is already a natural betrayal moment.
+    Answer:
+
+
+RULE DETAILS
+
+42. Return Fire against an Aimed Shot: is the 1 damage that gets through rolled on the armor table, or automatic?
+    Answer:
+
+43. Return Fire balance: against Hip Shots and Ranged Bash it beats Dodge and Taking cover outright (it negates everything and deals 1 back), and every model can use it. Dodge and Taking cover only matter against Aimed Shots. Fine?
+    Answer:
+
+44. Facing details: does a dodge move or a bash move change facing? Can a model spend a move action just to turn on the spot?
+    Line of sight stays 360 degrees as in the core rules (p36)?
+    Answer:
+
+45. cleva choppa: the current text shows no drawback (18 says all three have one).
+    If you swap in the opponent's natural 1, who has fumbled?
+    Answer:
+
+46. BOONS.md still lists dakka! dakka! dakka! above the Gork table (lines 8-10 of the current file), as well as in it.
+    Answer:
+
+47. Tankhammer detonate is single use: once per mission, or once per area?
+    Answer:

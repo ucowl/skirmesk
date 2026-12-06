@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Actions - Great Helm sci-fi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="page">
+  <header><h1>Wot to do wiv yer dice</h1><span class="sub">Action sheet 1/2: round, turn, actions</span></header>
+
+  <div class="cols">
+    <div>
+      <h2>Round</h2>
+      <ol>
+        <li><b>Initiative phase:</b> roll and sort dice.</li>
+        <li><b>Battle phase:</b> spend dice on actions.</li>
+        <li><b>Courage phase:</b> damaged models in contact test.</li>
+        <li>Check the end conditions, then start a new round.</li>
+      </ol>
+
+      <h2>Initiative phase</h2>
+      <ul>
+        <li>Each side rolls its initiative dice (see ork / NPC sheet) and sorts them from 6 down to 1.</li>
+        <li><b>Momentum mulligan:</b> first round: re-roll all dice that aren't 6s. Later rounds: re-roll one die per model of yours that has momentum (not spent).</li>
+        <li>A die can only be re-rolled once; the new result stands.</li>
+        <li><b>Who starts:</b> only one side has 6s: it must start. Several sides have 6s: most 6s decides who starts. Ties: most 5s, then 4s, &hellip;, then most momentum, then roll off.</li>
+      </ul>
+      <div class="blank">Turn order (table rule):</div>
+    </div>
+
+    <div>
+      <h2>Battle phase</h2>
+      <p>The highest die value still in play (all sides) is the <b>current step</b>. Only dice of that value can be spent. When they are gone, the next highest value is the step.</p>
+      <div class="box">
+        <b>On your turn, choose one:</b>
+        <ul>
+          <li><b>Activate:</b> spend one die of the current step; one of your models performs an action of that step.</li>
+          <li><b>Adjust:</b> turn one of your dice of the current step down by 1.</li>
+          <li><b>Pass:</b> only (and always) when you have no die in the current step.</li>
+        </ul>
+        <span class="note">Then the turn passes on. A model may act any number of times per round.</span>
+      </div>
+      <ul>
+        <li><b>Unwieldy weapon:</b> can attack only once per round.</li>
+        <li><b>Massive weapon:</b> heavy attacks only, and only with at least 1 momentum before the clash test. Bash as normal.</li>
+        <li><b>Moving:</b> inches, measure any time, front of base to front of base, any path. Not through models or gaps narrower than the base; never end overlapping. Leaving base contact is free.</li>
+        <li><b>Base contact:</b> bases touching (within 0.5" if you agree). Models can attack any enemy in base contact.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Action list</h2>
+  <table class="actions">
+    <tr><th class="c">Die</th><th>Action</th><th>Restriction</th><th>Effect</th></tr>
+
+    <tr><td class="d" rowspan="2"><span class="die">6</span></td>
+      <td class="name">Charge <span class="tag">run</span></td><td>must end contacting an enemy</td><td>move up to 6", gain 2 momentum</td></tr>
+    <tr class="group"><td class="name">Sprint <span class="tag">run</span></td><td>cannot contact an enemy</td><td>move up to 5", gain 2 momentum</td></tr>
+
+    <tr><td class="d" rowspan="2"><span class="die">5</span></td>
+      <td class="name">Engage <span class="tag">walk</span></td><td>must contact an enemy</td><td>move up to 4", gain 1 momentum</td></tr>
+    <tr class="group"><td class="name">Encircle <span class="tag">walk</span></td><td>cannot contact an enemy</td><td>move up to 3", gain 1 momentum</td></tr>
+
+    <tr><td class="d" rowspan="3"><span class="die">4</span></td>
+      <td class="name">Bash <span class="tag inv">clash</span></td><td>must be contacting an enemy</td><td>success: the attacker moves the defender up to 3" (it must fit); the defender loses all momentum. Can be defended like an attack.</td></tr>
+    <tr><td class="name">Ranged Bash <span class="tag inv">clash</span><br><span class="note">"suppressive fire"</span></td><td>cannot be contacting enemies; needs a ranged weapon and line of sight</td><td>success lets the defender move up to 3" and they lose all momentum</td></tr>
+    <tr class="group"><td class="name">Item</td><td>cannot be contacting enemies</td><td>use an equipped item</td></tr>
+
+    <tr><td class="d" rowspan="2"><span class="die">3</span></td>
+      <td class="name">Lunge <span class="tag">step</span></td><td>must contact an enemy</td><td>move up to 2"</td></tr>
+    <tr class="group"><td class="name">Shift <span class="tag">step</span></td><td>cannot contact an enemy</td><td>move up to 1"</td></tr>
+
+    <tr><td class="d" rowspan="2"><span class="die">2</span></td>
+      <td class="name">Light melee (LA) <span class="tag inv">clash</span></td><td>must be contacting an enemy</td><td>success deals 1 damage</td></tr>
+    <tr class="group"><td class="name">Light ranged (LRA) <span class="tag inv">clash</span><br><span class="note">"Hip Shot"</span></td><td>cannot be contacting enemies</td><td>success deals 1 damage</td></tr>
+
+    <tr><td class="d" rowspan="3"><span class="die">1</span></td>
+      <td class="name">Heavy melee (HA) <span class="tag inv">clash</span></td><td>must be contacting an enemy</td><td>success deals 2 damage</td></tr>
+    <tr><td class="name">Heavy ranged (HRA) <span class="tag inv">clash</span><br><span class="note">"Aimed Shot"</span></td><td>cannot be contacting enemies</td><td>success deals 2 damage</td></tr>
+    <tr class="group"><td class="name">Interact</td><td>cannot be contacting enemies</td><td>interact with an objective or terrain (loot markers)</td></tr>
+
+    <tr class="group"><td class="d"><span class="die">x</span></td>
+      <td class="name">Battle cry</td><td>spend one die of the current step; at most twice per round</td><td>the battle crier gains 1 momentum, then roll one die per ally within 3". Each ally that rolls 4+ gains 1 momentum itself.</td></tr>
+  </table>
+
+  <div class="box">
+    <b>Shooting</b>
+    <ul style="columns: 2; column-gap: 6mm;">
+      <li>Line of sight: an unobstructed line from the shooter's head to any part of the target's body (ignore bases). Models see in all directions.</li>
+      <li>No shooting while in base contact with an enemy.</li>
+      <li>No limit on ranged attacks per model per round.</li>
+      <li>Range is unlimited unless the weapon says <b>range x</b>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page">
+  <header><h1>Krumpin' &amp; gettin' krumped</h1><span class="sub">Action sheet 2/2: clash tests, defenses, damage, courage</span></header>
+
+  <div class="cols">
+    <div>
+      <h2>Clash test</h2>
+      <ol>
+        <li>Spend the die, choose attacker and defender.</li>
+        <li>Attacker spends momentum (+1 each) and adds weapon, item and outnumbering bonuses.</li>
+        <li>Defender chooses a defense <b>before any dice are rolled</b> and adds its bonuses.</li>
+        <li>Both roll one d6 at the same time and add their bonuses.</li>
+      </ol>
+      <div class="box">
+        <b>Attacker total &ge; defender total:</b> attacker wins, gains 1 momentum, applies the action's effect.<br>
+        <b>Otherwise:</b> defender wins, gains 1 momentum, applies the defense's effect.
+      </div>
+      <ul>
+        <li><b>Max bonus</b> per model in one clash test: +6.</li>
+        <li><b>Outnumbering:</b> +1 per other model of your side in base contact with the enemy model in this clash, unless that model is also in contact with a different enemy. Attacker and defender.</li>
+        <li><b>Fumble:</b> a natural 1 counts as 0 and gives the opponent +1. Other bonuses stay.</li>
+        <li><b>Perfect clash</b> (melee attacks): both roll a natural 6: re-roll with the same bonuses.</li>
+        <li><b>Fumbled clash</b> (melee attacks): both roll a natural 1: no winner, spent momentum is lost, nudge the two apart (max 0.5").</li>
+        <li><b>No defense declared</b> and the defender wins: the attack misses, the defender gains 1 momentum, no defense effect.</li>
+      </ul>
+
+      <h2>Courage phase</h2>
+      <p>After all dice are spent. Every <b>damaged model in base contact with an enemy</b> tests. The side with the most total damage tests first (tie: fewer models, then less momentum).</p>
+      <table>
+        <tr><th>Difficulty (from 0)</th><th>Bonuses</th></tr>
+        <tr><td>+1 per model of your side removed (incl. fled)<br>+1 per damage on the tester<br>+1 per gruesome marker of your side</td>
+            <td>+1 per momentum spent<br>+1 per undamaged model of your side in contact with the tester<br>+ item / boon bonuses</td></tr>
+      </table>
+      <p>Roll a d6 &ge; difficulty to stay. <b>A natural 6 always passes.</b> Fail: the model flees (removed). You may choose to fail.</p>
+
+      <h2>Keywords</h2>
+      <table>
+        <tr><td class="k n">LA / HA</td><td>light / heavy melee attack (die 2 / die 1)</td></tr>
+        <tr><td class="k n">LRA / HRA</td><td>light / heavy ranged attack (die 2 / die 1)</td></tr>
+        <tr><td class="k n">automatic damage</td><td>damage applied without an armor roll</td></tr>
+        <tr><td class="k n">between</td><td>the defender draws ONE line from any point of the attacker's base to any point of its own base; every model or terrain feature on it is between, except anything touching the attacker's base</td></tr>
+        <tr><td class="k n">facing</td><td>the way the model's face points. Turn only during your own moves (incl. dodge); any move action may be used just to turn. Bashed models keep their facing.</td></tr>
+        <tr><td class="k n">behind</td><td>draw ONE line through the target in its facing direction, extend it behind the target. Attacker touching it = behind.</td></tr>
+        <tr><td class="k n">blast x</td><td>on a successful clash test, roll one die per other model within x" of (and visible to) the target: on a 4+ it takes 1 automatic damage</td></tr>
+      </table>
+    </div>
+
+    <div>
+      <h2>Defenses against melee</h2>
+      <table>
+        <tr><th>Defense</th><th>If the defender wins</th></tr>
+        <tr><td class="k">Block</td><td>negate all damage</td></tr>
+        <tr><td class="k">Dodge</td><td>negate all damage; may move up to 1" (may end in contact with enemies). Medium armor +1, light armor +2.</td></tr>
+        <tr><td class="k">Parry</td><td>negate all damage; gain 1 extra momentum</td></tr>
+        <tr><td class="k">Riposte</td><td>negate all damage; the attacker takes 1 damage, no armor roll</td></tr>
+      </table>
+
+      <h2>Defenses against ranged attacks</h2>
+      <table>
+        <tr><th>Defense</th><th>Needs / bonus</th><th>If the defender wins</th></tr>
+        <tr><td class="k">Return Fire</td><td>needs a ranged weapon</td><td>negate up to 1 damage (the rest is rolled on the armor table as normal); deal 1 automatic damage to the attacker</td></tr>
+        <tr><td class="k">Taking cover</td><td>+1 per model or terrain feature between</td><td>negate all damage; roll one die per model between: on a 4+ that model takes 1 automatic damage (allies too: friendly fire is on)</td></tr>
+        <tr><td class="k">Dodge</td><td>medium +1, light +2</td><td>negate all damage; may move up to 1" immediately</td></tr>
+      </table>
+      <p class="note">Return Fire has no line of sight or base contact restriction.</p>
+
+      <h2>Armor &amp; damage</h2>
+      <p>When an attack deals damage, the defender rolls a d6 on the armor table:</p>
+      <table>
+        <tr><th class="c">d6</th><th>Result</th></tr>
+        <tr><td class="c"><span class="die sm">6</span></td><td><b>Impervious!</b> no damage</td></tr>
+        <tr><td class="c">2-5</td><td><b>Struck:</b> the damage applies</td></tr>
+        <tr><td class="c"><span class="die sm">1</span></td><td><b>Pierced!</b> the damage +1 applies</td></tr>
+      </table>
+      <table>
+        <tr><th>Armor</th><th>Pierced! on</th><th>Dodge</th><th>Move</th></tr>
+        <tr><td class="k">Heavy</td><td>1</td><td>&ndash;</td><td>&ndash;</td></tr>
+        <tr><td class="k">Medium</td><td>1-2</td><td>+1</td><td>&ndash;</td></tr>
+        <tr><td class="k">Light</td><td>1-3</td><td>+2</td><td>+1" run, walk, step</td></tr>
+      </table>
+      <ul>
+        <li>A model is removed when its damage reaches its max hp.</li>
+        <li><b>Gruesome death:</b> Pierced! and the damage reaches max hp: replace the model with a gruesome marker. It blocks movement like a model of its side and counts for courage.</li>
+      </ul>
+
+      <h2>Hazards</h2>
+      <p>Bashed into a hazard or over an edge: stop just before it and roll a d6. <b>5-6</b> regain footing, no damage. <b>2-4</b> hazard damage. <b>1</b> hazard damage +1. Falling: hazard damage = elevation level (1-3), no armor roll.</p>
+
+      <h2>Momentum</h2>
+      <ul>
+        <li>Gain: run +2, walk +1, battle cry, and +1 for every clash test won (attacker or defender).</li>
+        <li>Max 3 per model; any more is lost.</li>
+        <li>Attacker: spend before rolling, +1 each. <b>Defenders cannot spend momentum</b> on clash tests.</li>
+        <li>Courage test: spend before rolling, +1 each.</li>
+        <li>Momentum dodge: after winning with Dodge, spend momentum (also the one just gained) for +1" extra dodge move each.</li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

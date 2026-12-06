@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ork squad - Great Helm sci-fi</title>
+<link rel="stylesheet" href="style.css">
+<style>.roster td { height: 13mm; }</style>
+</head>
+<body>
+
+<section class="page dense">
+  <header><h1>Da Boyz</h1><span class="sub">Ork sheet &middot; Boss name / player: <span class="fill"></span></span></header>
+
+  <div class="cols">
+    <div>
+      <h2>Squad</h2>
+      <table>
+        <tr><th>Model</th><th class="c">Count</th><th class="c">Max hp</th><th class="c">Initiative dice</th></tr>
+        <tr><td class="k">Boss</td><td class="c">1</td><td class="c">6</td><td class="c">2</td></tr>
+        <tr><td class="k">Goon</td><td class="c">4</td><td class="c">4</td><td class="c">1 each</td></tr>
+        <tr><td class="k">Bomb squig</td><td class="c">0-2</td><td class="c">1</td><td class="c">1 each</td></tr>
+      </table>
+      <ul>
+        <li><b>Initiative dice:</b> 1 base + 1 per goon or squig + 2 per boss (7 at full strength), minimum 3.</li>
+        <li><b>Boss</b> (passive): counts as 2 for initiative dice and has +2 max hp.</li>
+        <li><b>Orks is never beaten</b> (passive): damage adds at most +1 to an ork's courage difficulty.</li>
+        <li><b>Goons:</b> armor chosen by the player.</li>
+        <li><b>Bomb squig</b> (optional): each one replaces a goon. No armor. Weapons: bite and explosives. Never gets boons.</li>
+        <li><b>Expendable</b> (squig, passive): a removed squig does not add to ork courage difficulty and leaves no gruesome marker.</li>
+      </ul>
+
+      <h2>Armor</h2>
+      <table>
+        <tr><th>Armor</th><th>Pierced! on</th><th>Dodge</th><th>Move</th></tr>
+        <tr><td class="k">Heavy</td><td>1</td><td>&ndash;</td><td>&ndash;</td></tr>
+        <tr><td class="k">Medium</td><td>1-2</td><td>+1</td><td>&ndash;</td></tr>
+        <tr><td class="k">Light</td><td>1-3</td><td>+2</td><td>+1" run, walk, step</td></tr>
+        <tr><td class="k">None (squig)</td><td>1-5</td><td>+3</td><td>+2" run, walk, step</td></tr>
+      </table>
+      <p class="note">Armor roll d6: 6 Impervious! no damage &middot; Struck: damage applies &middot; Pierced!: damage +1.</p>
+    </div>
+
+    <div>
+      <h2>Weapon keywords</h2>
+      <table>
+        <tr><td class="k n">LA / HA</td><td>light / heavy melee attack (die 2 / die 1)</td></tr>
+        <tr><td class="k n">LRA / HRA</td><td>light / heavy ranged attack (die 2 / die 1)</td></tr>
+        <tr><td class="k n">automatic damage</td><td>damage applied without an armor roll</td></tr>
+        <tr><td class="k n">behind</td><td>draw ONE line through the target in its facing direction and extend it behind the target. When any part of the attacker touches that line, it is behind the target.</td></tr>
+        <tr><td class="k n">blast x</td><td>on a successful clash test, roll one die per other model within x" of (and visible to) the target. On a 4+, that model automatically takes 1 damage.</td></tr>
+        <tr><td class="k n">no cover</td><td>defender cannot use Taking cover</td></tr>
+        <tr><td class="k n">range x</td><td>maximum range in inches</td></tr>
+        <tr><td class="k n">salvo</td><td>on an LRA, the attacker may re-roll its clash test die once</td></tr>
+        <tr><td class="k n">self target</td><td>can only target itself (no enemy contact needed)</td></tr>
+        <tr><td class="k n">unwieldy</td><td>this weapon can attack only once per round</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h2>Melee weapons</h2>
+      <table>
+        <tr><th>Weapon</th><th>Effect</th></tr>
+        <tr><td class="k n">Choppa</td><td>+1 to LA for every enemy in contact</td></tr>
+        <tr><td class="k n">Smash hammer</td><td>+1 to HA; defender cannot block, parry or riposte</td></tr>
+        <tr><td class="k n">Bite</td><td>+1 to LA against enemies with a bigger model (vertical height)</td></tr>
+        <tr><td class="k n">Tankhammer (detonate)</td><td>+2 to HA; blast 1</td></tr>
+        <tr><td class="k n">Tankhammer (bash)</td><td>-1 to LA; +2 to HA when behind the target</td></tr>
+        <tr><td class="k n">Knucklebustas</td><td>+3 to bash action</td></tr>
+        <tr><td class="k n">Fists</td><td>+1 to LA against enemies with a smaller model (vertical height)</td></tr>
+        <tr><td class="k n">Explosives</td><td>HA only; self target; blast 3</td></tr>
+      </table>
+      <p class="note">Tankhammer: choose the detonate or bash profile for each attack.</p>
+    </div>
+
+    <div>
+      <h2>Ranged weapons</h2>
+      <table>
+        <tr><th>Weapon</th><th>Gains</th><th>Effect</th><th class="c">Blast</th></tr>
+        <tr><td class="k n">Rokkit pistol</td><td class="n">LRA &amp; HRA</td><td>range 8"; +2 to Return Fire</td><td class="c">1</td></tr>
+        <tr><td class="k n">Two rokkit pistols</td><td class="n">LRA &amp; HRA</td><td>range 8"; salvo</td><td class="c">1</td></tr>
+        <tr><td class="k n">Rokkit launcha</td><td class="n">LRA &amp; HRA</td><td></td><td class="c">1</td></tr>
+        <tr><td class="k n">Rokkit rack</td><td class="n">HRA</td><td>no cover</td><td class="c">2</td></tr>
+        <tr><td class="k n">Pulsa rokkit</td><td class="n">HRA</td><td>+1 to any automatic damage caused by HRA</td><td class="c">2</td></tr>
+        <tr><td class="k n">'Eavy rokkit launcha</td><td class="n">HRA</td><td>unwieldy; +1 to HRA</td><td class="c">3</td></tr>
+      </table>
+      <p class="note">Gains: the model can make these ranged attacks. A ranged weapon also allows Ranged Bash and Return Fire.</p>
+    </div>
+  </div>
+
+  <h2>Roster</h2>
+  <table class="roster">
+    <colgroup><col style="width:14mm"><col style="width:22mm"><col style="width:46mm"><col></colgroup>
+    <tr><th>Model</th><th>Armor</th><th>Weapons</th><th>Boons</th></tr>
+    <tr><td class="who">Boss</td><td></td><td></td><td></td></tr>
+    <tr><td class="who">Goon</td><td></td><td></td><td></td></tr>
+    <tr><td class="who">Goon</td><td></td><td></td><td></td></tr>
+    <tr><td class="who">Goon</td><td></td><td></td><td></td></tr>
+    <tr><td class="who">Goon</td><td></td><td></td><td></td></tr>
+  </table>
+  <p class="note">A new boon goes to the squad mate with the fewest boons, never to a bomb squig.</p>
+</section>
+
+</body>
+</html>

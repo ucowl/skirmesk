@@ -1,0 +1,357 @@
+INDEX FOR: rules/text_raw.txt
+sha1 113faf57f12db5ef66ea4161ca26fc3975583faa | 8666 lines | 198 pages
+
+HOW TO USE
+- Do not read the whole rules file. grep this index for a topic, then read only the listed line range.
+- Read tool: offset=START limit=END-START+1   |   shell: sed -n 'START,ENDp' "<rules file>"
+- Line numbers are 1-based and inclusive. They are only valid while the rules file's sha1 matches the one above.
+- PAGE is the page number printed in the book, which equals the PDF page number. Each page's first line starts with a form feed (\f).
+- Two-column pages are extracted side by side, so one line can hold text from both columns.
+- For a term not listed here: grep -n -i 'term' "<rules file>", then use the PAGES table to see which page/section the hit is on.
+- Scenarios (p60-101) and solo scenarios (p168-185) are listed by name in PAGES only.
+- The book's own contents pages (p4-5) have wrong page numbers in places; the ranges below are checked against the text.
+
+SECTIONS (a group's range covers all of its entries)
+LINES        PAGES    SECTION
+1-211        1-6      front matter
+1-6          1-2      front matter > Cover
+7-47         3        front matter > Legal & Credits
+48-163       4-5      front matter > Contents
+164-211      6        front matter > Foreword
+212-263      7-8      core rules
+214-228      8        core rules > Introduction
+229-255      8        core rules > The play area
+256-263      8        core rules > Scenes
+264-303      9        game components
+267-276      9        game components > Game components
+277-287      9        game components > Miniatures
+288-303      9        game components > Base sizes
+304-351      10       your loyal knights
+312-320      10       your loyal knights > Equipment
+321-337      10       your loyal knights > Damage
+338-351      10       your loyal knights > Armor
+352-382      11       the game round
+358-382      11       the game round > The game phases
+383-430      12       initiative phase
+383-425      12       initiative phase > Initiative roll
+426-430      12       initiative phase > Re-rolling dice
+431-567      13-15    battle phase
+437-475      13-14    battle phase > Initiative dice steps
+476-493      14       battle phase > Spending dice
+494-517      14       battle phase > Adjusting dice
+518-567      15       battle phase > Intro action list
+568-644      16-17    moving knights
+586-604      16       moving knights > Base contact
+605-644      17       moving knights > Bash action
+645-713      18-19    momentum
+652-656      18       momentum > Gaining momentum
+657-692      18       momentum > Spending momentum
+693-713      19       momentum > Momentum limit
+714-848      20-22    clash tests
+728-754      20       clash tests > Clash bonuses
+755-763      20       clash tests > Perfect clash
+764-805      21       clash tests > Fumbles
+806-848      22       clash tests > Outnumbering
+849-896      23       clash defenses
+856-896      23       clash defenses > Choose a defense
+897-1060     24-27    dealing damage
+897-918      24       dealing damage > The armor roll
+919-949      24       dealing damage > Applying damage
+950-995      25       dealing damage > Gruesome deaths
+996-1060     26-27    dealing damage > Clash breakdown
+1061-1166    28-29    courage phase
+1070-1086    28       courage phase > Taking courage tests
+1087-1099    28       courage phase > Courage test difficulty
+1100-1105    28       courage phase > Courage test bonuses
+1106-1111    28       courage phase > Round ends
+1112-1166    29       courage phase > Round breakdown
+1167-1257    30-32    your first game
+1206-1257    31-32    your first game > Intro scenario
+1258-1475    33-37    advanced rules
+1261-1330    34-35    advanced rules > Advanced action list
+1331-1339    35       advanced rules > Item action
+1340-1351    35       advanced rules > Battlecry
+1352-1376    35       advanced rules > Interact action
+1377-1399    36       advanced rules > Ranged attacks
+1400-1413    36       advanced rules > Complex weapons
+1414-1425    36       advanced rules > Cover
+1426-1475    37       advanced rules > Recruiting knights
+1476-1897    38-47    equipment
+1497-1528    38-39    equipment > Profiles
+1529-1555    39       equipment > Armor list
+1556-1648    40-41    equipment > Weapon lists
+1649-1776    42-44    equipment > Item lists
+1777-1821    45       equipment > Upgrades
+1822-1862    46       equipment > Legendary items
+1863-1897    47       equipment > Legendary armors
+1898-2197    48-54    terrain
+1912-1950    49-50    terrain > Terrain features
+1951-2041    50-51    terrain > Features list
+2042-2091    52       terrain > Hazardous terrain
+2092-2145    53       terrain > Elevation
+2146-2197    54       terrain > Terrain navigation
+2198-4304    55-101   playing a game
+2201-2234    56       playing a game > Game types
+2235-2251    56       playing a game > Scenarios & Scenes
+2252-2302    57       playing a game > Objectives
+2303-4304    58-101   playing a game > Scenario setup & scenario list
+4305-4723    102-111  knightly quests
+4310-4358    103      knightly quests > Campaign play
+4359-4382    104      knightly quests > Quest progression
+4383-4408    104      knightly quests > Named knights
+4409-4472    105-106  knightly quests > Stat points
+4473-4496    106      knightly quests > Promotions
+4497-4543    107      knightly quests > Skills & Abilities
+4544-4592    108      knightly quests > Achieving renown
+4593-4723    109-111  knightly quests > Achievement lists
+4724-5081    112-119  organizing a battle
+4759-4771    112      organizing a battle > Selecting knights
+4772-4802    113      organizing a battle > After the battle
+4803-4818    113      organizing a battle > Spoils of war table
+4819-4863    114      organizing a battle > Missing knights
+4864-4913    115      organizing a battle > Hold a feast
+4914-4962    116      organizing a battle > Managing knights
+4963-5022    117      organizing a battle > Equipping named knights
+5023-5081    118-119  organizing a battle > Knight register & cards
+5082-5576    120-131  optional rules
+5101-5151    122      optional rules > Dual wielding
+5152-5200    123      optional rules > Battlefield events
+5201-5254    124      optional rules > Soldiers list
+5255-5302    125      optional rules > Improvised weapons
+5303-5329    126      optional rules > Improvised armor
+5330-5382    127      optional rules > Beasts
+5383-5426    128      optional rules > Natural weapons
+5427-5524    129-130  optional rules > Npc list
+5525-5576    131      optional rules > Knightly tactics
+5577-5726    132-134  mounted knights
+5586-5624    132      mounted knights > Cavalry rules
+5625-5672    133      mounted knights > Mounted actions
+5673-5726    134      mounted knights > Joust action list
+5727-5977    135-139  multiplayer games
+5727-5763    135      multiplayer games > Sets
+5764-5814    136      multiplayer games > Scaling up games
+5815-5914    137-138  multiplayer games > Grand skirmish
+5915-5977    139      multiplayer games > Grand skirmish actions
+5978-8623    140-197  solo
+5989-6030    142      solo > Playing solo
+6031-6076    143      solo > Traditional solo
+6077-6124    144      solo > Enemy initiative
+6125-6172    145      solo > Enemy behavior
+6173-6238    146      solo > Enemy actions
+6239-6331    147-148  solo > Narrative solo
+6332-6382    149      solo > The Man-Animals
+6383-6479    150-151  solo > Nemesis
+6480-6549    152      solo > Man-Animal actions
+6550-6561    153      solo > Narrative campaigns
+6562-6600    153      solo > Campaign turn
+6601-6697    154-155  solo > Encounters
+6698-6802    156-158  solo > The Hex map
+6803-6964    159-161  solo > Encounter tables
+6965-7127    162-164  solo > Event tables
+7128-7178    165      solo > Organizing encounters
+7179-7226    166      solo > After the encounter
+7227-8054    167-185  solo > Solo scenarios
+8055-8426    186-193  solo > Narrative entries
+8427-8623    194-197  solo > Special entries
+8624-8666    198      about the author
+
+PAGES
+PAGE  LINES        TITLE
+1     1-2          Cover
+2     3-6          (image only)
+3     7-47         Legal & Credits
+4     48-102       Contents
+5     103-163      Contents cont
+6     164-211      Foreword
+7     212-213      Core Rules (chapter title page)
+8     214-263      Introduction
+9     264-303      Getting started
+10    304-351      Your loyal Knights
+11    352-382      The game round
+12    383-430      Initiative phase
+13    431-469      Battle phase
+14    470-517      Battle phase
+15    518-567      Intro action list
+16    568-604      Moving knights
+17    605-644      Bash Actions
+18    645-692      Momentum
+19    693-713      Momentum limit
+20    714-763      Clash tests
+21    764-805      Fumbles
+22    806-848      Outnumbering
+23    849-896      Clash defenses
+24    897-949      Dealing damage
+25    950-995      Gruesome deaths
+26    996-1049     Clash breakdown
+27    1050-1060    (full page image)
+28    1061-1111    Courage phase
+29    1112-1166    Round breakdown
+30    1167-1205    Your first game
+31    1206-1251    intro scenario
+32    1252-1257    (full page image)
+33    1258-1260    Advanced rules (chapter title page)
+34    1261-1327    Advanced action list
+35    1328-1376    Advanced rules
+36    1377-1425    Ranged Attacks
+37    1426-1475    Recruiting knights
+38    1476-1522    Equipment
+39    1523-1555    Armor
+40    1556-1601    Weapon lists
+41    1602-1648    Weapon lists
+42    1649-1692    Worn items
+43    1693-1730    Use items
+44    1731-1776    Consumable items
+45    1777-1821    Upgrades
+46    1822-1862    Legendary items
+47    1863-1897    Legendary armors
+48    1898-1899    Terrain (chapter title page)
+49    1900-1947    Terrain collections
+50    1948-1995    Terrain features
+51    1996-2041    Terrain features 2
+52    2042-2091    Hazardous terrain
+53    2092-2145    Elevation
+54    2146-2197    Terrain navigation
+55    2198-2200    Playing a game (chapter title page)
+56    2201-2251    Greathelm games
+57    2252-2302    Objectives
+58    2303-2353    Scenarios
+59    2354-2359    (full page image)
+60    2360-2408    Tournament
+61    2409-2456    Tournament scene 2
+62    2457-2505    Battlefield
+63    2506-2554    Battlefield scene 2a
+64    2555-2606    Battlefield scene 2b
+65    2607-2654    Battlefield scene 2c
+66    2655-2698    Watchtower
+67    2699-2744    Watchtower scene 2
+68    2745-2791    Rescue raid
+69    2792-2835    Rescue raid scene 2
+70    2836-2882    Rescue raid scene 3
+71    2883-2888    (full page image)
+72    2889-2934    River rumble
+73    2935-2981    River rumble scene 2
+74    2982-3029    Fort fight
+75    3030-3075    Fort fight scene 2
+76    3076-3123    Bridge battle
+77    3124-3172    Bridge battle scene 2
+78    3173-3219    Settlement sack
+79    3220-3271    Settlement sack scene 2a
+80    3272-3322    Settlement sack scene 2b
+81    3323-3371    Settlement sack scene 2c
+82    3372-3419    Under mine
+83    3420-3468    Under mine scene 2
+84    3469-3517    Convoy chaos
+85    3518-3565    Convoy chaos scene 2
+86    3566-3610    Mountain mayhem
+87    3611-3659    Mountain mayhem scene 2
+88    3660-3709    Marsh mash up
+89    3710-3759    Marsh mash up scene 2
+90    3760-3805    Urban combat
+91    3806-3854    Urban combat scene 2
+92    3855-3903    Urban combat scene 3
+93    3904-3909    (full page image)
+94    3910-3958    Wave war
+95    3959-4006    Wave war scene 2
+96    4007-4052    Castle siege
+97    4053-4100    Castle siege scene 2
+98    4101-4150    Castle siege scene 3
+99    4151-4199    Chaotic clash (multiplayer scenario, odd number of players)
+100   4200-4251    Rivals of battle (multiplayer scenario, even number of players)
+101   4252-4304    Rivals of battle scene 2 (multiplayer scenario, even number of players)
+102   4305-4309    Knightly quests (chapter title page)
+103   4310-4358    Knightly quests
+104   4359-4408    Quest progression
+105   4409-4455    Stat points
+106   4456-4496    Knight promotions
+107   4497-4543    Skills and abilities
+108   4544-4592    Achieving renown
+109   4593-4633    Tier 1 achievements
+110   4634-4676    Tier 2 achievements
+111   4677-4723    Unique achievements
+112   4724-4771    Organizing a battle
+113   4772-4818    After the battle
+114   4819-4863    Missing knights
+115   4864-4913    Hold a feast
+116   4914-4962    Managing knights
+117   4963-5022    Equipping named knights
+118   5023-5051    Knight register
+119   5052-5081    Knight cards
+120   5082-5094    Optional rules (chapter title page)
+121   5095-5100    (full page image)
+122   5101-5151    Dual wielding
+123   5152-5200    Battlefield events
+124   5201-5254    Medieval soldiers
+125   5255-5302    Improvised weapons
+126   5303-5329    Improvised armor
+127   5330-5382    Beasts
+128   5383-5426    Natural weapons
+129   5427-5471    Npc’s
+130   5472-5524    Npc lists
+131   5525-5576    Knightly tactics
+132   5577-5624    Mounted knights
+133   5625-5672    Mounted actions
+134   5673-5726    Joust action list
+135   5727-5763    Multiplayer games
+136   5764-5814    Scaling up games
+137   5815-5863    Grand skirmish
+138   5864-5914    Playing grand skirmish
+139   5915-5977    Grand skirmish actions
+140   5978-5982    Solo (chapter title page)
+141   5983-5988    (full page image)
+142   5989-6030    Playing solo
+143   6031-6076    Traditional solo
+144   6077-6124    Enemy initiative
+145   6125-6172    Enemy behavior
+146   6173-6238    Enemy actions
+147   6239-6283    Narrative solo
+148   6284-6331    Your story
+149   6332-6382    The man-animals
+150   6383-6430    Nemesis enemies
+151   6431-6479    Gaining nemesis
+152   6480-6549    Man-animal actions
+153   6550-6600    Narrative campaigns
+154   6601-6648    Encounters
+155   6649-6697    Difficulty level
+156   6698-6744    The hex map
+157   6745-6781    Locations
+158   6782-6802    (hex map image, labels only)
+159   6803-6858    Encounter tables
+160   6859-6913    Encounter tables
+161   6914-6964    Encounter tables
+162   6965-7018    Event table 1
+163   7019-7072    Event table 2
+164   7073-7127    Event table 3
+165   7128-7178    Organizing encounters
+166   7179-7226    After the encounter
+167   7227-7229    Solo scenarios (chapter title page)
+168   7230-7274    Introduction
+169   7275-7321    Initiation (solo scenario start)
+170   7322-7368    1 Shack attack
+171   7369-7374    (full page image)
+172   7375-7422    2 Green village
+173   7423-7472    2 Green village scene 2
+174   7473-7519    3 The sanctuary
+175   7520-7569    3 The sanctuary scene 2 - THE SHRINE
+176   7570-7618    4 The bridge
+177   7619-7666    4 The bridge scene 2 - THE PRISONER
+178   7667-7715    5 Yellow village
+179   7716-7765    5 Yellow village scene 2
+180   7766-7810    6 The temple
+181   7811-7860    6 The temple scene 2 - THE ATRIUM
+182   7861-7906    7 Enemy camp
+183   7907-7955    7 Enemy camp scene 2 - THE NEMESIS
+184   7956-8005    Ambush! (solo encounter scenario)
+185   8006-8054    Captured! (solo encounter scenario)
+186   8055-8057    Narrative entries (chapter title page)
+187   8058-8117    Narrative entries
+188   8118-8164    Narrative entries
+189   8165-8212    Narrative entries
+190   8213-8263    Narrative entries
+191   8264-8324    Narrative entries
+192   8325-8380    Narrative entries
+193   8381-8426    Narrative entries
+194   8427-8472    Special entries
+195   8473-8529    Special entries
+196   8530-8571    Special entries
+197   8572-8623    Special entries
+198   8624-8666    About the author

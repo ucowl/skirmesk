@@ -1,0 +1,22 @@
+node_modules
+
+# Output
+/.svelte-kit
+/build
+
+# Firebase
+.firebase
+*-debug.log
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Vite
+vite.config.ts.timestamp-*
+
+/rules/GREATHELM_raw.pdf

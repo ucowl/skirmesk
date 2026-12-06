@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NPCs - Great Helm sci-fi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="page dense">
+  <header><h1>Da Humies</h1><span class="sub">NPC sheet: guard, vet guard, ad mech &middot; robot boss: area sheet</span></header>
+
+  <div class="cols">
+    <div>
+      <h2>All NPCs</h2>
+      <ul>
+        <li><b>Weapons and armor:</b> what you see is what you get. Each model uses the weapons it carries, from the weapon list.</li>
+        <li><b>Initiative dice:</b> 1 base + 1 per model + 1 extra per leader, minimum 3.</li>
+        <li><b>hp:</b> 3 for every model, leaders included.</li>
+        <li><b>Weakness:</b> a model whose only melee weapon is a bayonet, gun butt or fists cannot riposte.</li>
+        <li><b>Default armor:</b> guard light, vet guard medium, ad mech medium.</li>
+        <li><b>Armor:</b> heavy: Pierced! on 1. Medium: Pierced! on 1-2, dodge +1. Light: Pierced! on 1-3, dodge +2, +1" run, walk, step. Armor roll d6: 6 Impervious! no damage, Struck: damage applies, Pierced!: damage +1.</li>
+      </ul>
+
+      <h2>Weapon keywords</h2>
+      <table class="wl kw">
+        <tr><td class="k n">range x</td><td>maximum range in inches</td></tr>
+        <tr><td class="k n">rending</td><td>the defender's Pierced! range grows by 1 (heavy 1-2, medium 1-3, light 1-4)</td></tr>
+        <tr><td class="k n">hot</td><td>if the attacker fumbles (natural 1) with this weapon, they take 1 automatic damage</td></tr>
+        <tr><td class="k n">shock</td><td>success removes 2 momentum from the defender</td></tr>
+        <tr><td class="k n">stun</td><td>success removes all momentum from the defender</td></tr>
+        <tr><td class="k n">no cover</td><td>defender cannot use Taking cover</td></tr>
+        <tr><td class="k n">indirect</td><td>does not need line of sight</td></tr>
+        <tr><td class="k n">unwieldy</td><td>this weapon can attack only once per round</td></tr>
+        <tr><td class="k n">blast x</td><td>on a successful clash test, roll one die per other model within x" of (and visible to) the target: on a 4+ it takes 1 automatic damage</td></tr>
+        <tr><td class="k n">automatic damage</td><td>no armor roll</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Faction skills</h2>
+      <div class="box">
+        <b>Guard: Vox relay</b><br>
+        At the start of each round, before the initiative roll, the NPC player places the vox-relay token anywhere on the table (or moves it there). When a guard model performs a battle cry, guard within 3" of the token also count as within 3" of the battle crier. Each model still rolls only once. The token cannot be attacked and blocks nothing.
+      </div>
+      <div class="box">
+        <b>Vet guard: Orders (aura)</b><br>
+        After the initiative roll each round, the NPC player picks one order for the vet guard leader. The leader and all vet guard within 12" of it get the bonus, checked when it is used. No more orders once the leader is removed.
+        <ul>
+          <li><b>Take aim!</b> +1 to LRA and HRA</li>
+          <li><b>Fix bayonets!</b> +1 to LA and HA</li>
+          <li><b>Dig in!</b> +1 to Taking cover</li>
+          <li><b>Move! Move! Move!</b> +1" to run, walk and step</li>
+        </ul>
+        <b>Vet guard: Fatalistic</b><br>
+        Removed allies do not add to vet guard courage difficulty.
+      </div>
+      <div class="box">
+        <b>Ad mech: Doctrina</b><br>
+        After the initiative roll each round, the NPC player picks one for all ad mech:
+        <ul>
+          <li><b>Protector:</b> +1 to Return Fire and Taking cover</li>
+          <li><b>Conqueror:</b> +1 to LRA and HRA</li>
+        </ul>
+        <b>Switch:</b> on the NPC turn, instead of activating, spend one die of the current step to switch all ad mech to the other doctrina.
+      </div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h2>Ranged weapons</h2>
+      <table class="wl">
+        <tr><th>Weapon</th><th>Effect</th></tr>
+        <tr><td class="k">Arc pistol</td><td>Gain LRA; range 8"; stun</td></tr>
+        <tr><td class="k">Arc rifle</td><td>Gain LRA &amp; HRA; stun</td></tr>
+        <tr><td class="k">Autostubber</td><td>Gain LRA &amp; Ranged Bash; +2 to Ranged Bash</td></tr>
+        <tr><td class="k">Bolt pistol</td><td>Gain LRA; range 8"; +1 to LRA</td></tr>
+        <tr><td class="k">Boltgun</td><td>Gain LRA &amp; HRA; +1 to LRA</td></tr>
+        <tr><td class="k">Flamer</td><td>Gain LRA; range 6"; no cover; blast 1</td></tr>
+        <tr><td class="k">Flechette blaster</td><td>Gain LRA; range 8"; no cover</td></tr>
+        <tr><td class="k">Galvanic rifle, lasrifle, stakethrower</td><td>Gain LRA &amp; HRA; +1 to HRA</td></tr>
+        <tr><td class="k">Grenade launcher</td><td>Gain LRA &amp; HRA; blast 1</td></tr>
+        <tr><td class="k">Lasgun, lascarbine, autogun, stubcarbine</td><td>Gain LRA &amp; HRA</td></tr>
+        <tr><td class="k">Laspistol, autopistol</td><td>Gain LRA; range 8"</td></tr>
+        <tr><td class="k">Long-las, transuranic arquebus</td><td>Gain HRA; unwieldy; +2 to HRA; no cover</td></tr>
+        <tr><td class="k">Master-crafted radium pistol, relic laspistol</td><td>Gain LRA; range 8"; rending</td></tr>
+        <tr><td class="k">Meltagun</td><td>Gain HRA; range 6"; +2 to HRA; rending</td></tr>
+        <tr><td class="k">Missile launcher</td><td>Gain HRA; unwieldy; blast 2</td></tr>
+        <tr><td class="k">Mortar barrage</td><td>Gain HRA; unwieldy; indirect; blast 2</td></tr>
+        <tr><td class="k">Neural whips</td><td>Gain LRA; range 3"; stun (also melee)</td></tr>
+        <tr><td class="k">Phosphor blast pistol</td><td>Gain LRA; range 8"; blast 1</td></tr>
+        <tr><td class="k">Plasma gun, plasma caliver</td><td>Gain HRA; +1 to HRA; hot</td></tr>
+        <tr><td class="k">Plasma pistol</td><td>Gain HRA; range 8"; +1 to HRA; hot</td></tr>
+        <tr><td class="k">Radium carbine</td><td>Gain LRA &amp; HRA; rending</td></tr>
+        <tr><td class="k">Remote detonator</td><td>Gain HRA; indirect; blast 2</td></tr>
+        <tr><td class="k">Scoped lascarbine</td><td>Gain LRA &amp; HRA; +1 to LRA; rending</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Melee weapons</h2>
+      <table class="wl">
+        <tr><th>Weapon</th><th>Effect</th></tr>
+        <tr><td class="k">Arc maul</td><td>+1 to HA; stun</td></tr>
+        <tr><td class="k">Bayonet, gun butt, fists</td><td>no bonus</td></tr>
+        <tr><td class="k">Bionic arm</td><td>+1 to HA</td></tr>
+        <tr><td class="k">Chainsword</td><td>+1 to LA</td></tr>
+        <tr><td class="k">Chordclaw, transonic blades, transonic razor</td><td>+1 to LA and HA; rending</td></tr>
+        <tr><td class="k">Neural whips</td><td>+1 to LA; stun (also ranged)</td></tr>
+        <tr><td class="k">Power weapon</td><td>+1 to HA; rending</td></tr>
+        <tr><td class="k">Surgical saw</td><td>rending</td></tr>
+        <tr><td class="k">Taser goad</td><td>+1 to LA; shock</td></tr>
+        <tr><td class="k">Trench club</td><td>+1 to HA; shock</td></tr>
+      </table>
+
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

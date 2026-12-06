@@ -1,0 +1,119 @@
+@page { size: A4 portrait; margin: 9mm; }
+
+* { box-sizing: border-box; }
+
+html { background: #ddd; }
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.28;
+  color: #000;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  padding: 9mm;
+  margin: 8mm auto;
+  background: #fff;
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+}
+.page:last-child { page-break-after: auto; break-after: auto; }
+
+@media print {
+  html { background: none; }
+  .page { margin: 0; width: auto; height: 279mm; padding: 0; }
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2.2pt solid #000;
+  padding-bottom: 1.5mm;
+  margin-bottom: 3mm;
+}
+header h1 { margin: 0; font-size: 19pt; letter-spacing: 0.5pt; text-transform: uppercase; }
+header .sub { font-size: 8.5pt; color: #333; }
+
+h2 {
+  margin: 3mm 0 1.2mm;
+  font-size: 10pt;
+  text-transform: uppercase;
+  letter-spacing: 0.4pt;
+  border-bottom: 0.8pt solid #000;
+  padding-bottom: 0.6mm;
+  break-after: avoid;
+}
+h2:first-child { margin-top: 0; }
+h3 { margin: 2mm 0 0.8mm; font-size: 9pt; break-after: avoid; }
+
+p { margin: 0 0 1.2mm; }
+ul, ol { margin: 0 0 1.2mm; padding-left: 4.2mm; }
+li { margin: 0 0 0.4mm; }
+
+table { width: 100%; border-collapse: collapse; margin: 0 0 1.6mm; break-inside: avoid; }
+th, td { text-align: left; vertical-align: top; padding: 0.7mm 1.2mm; border-bottom: 0.4pt solid #999; }
+th { background: #e6e6e6; font-weight: bold; border-bottom: 0.8pt solid #000; font-size: 8pt; text-transform: uppercase; letter-spacing: 0.2pt; }
+td.n, th.n { white-space: nowrap; }
+td.c, th.c { text-align: center; }
+tr.sub td { background: #f2f2f2; font-weight: bold; }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 5mm; }
+.cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 4mm; }
+.span { grid-column: 1 / -1; }
+
+.box { border: 0.8pt solid #000; padding: 1.5mm 2mm; margin-bottom: 2mm; break-inside: avoid; }
+.note { font-size: 7.8pt; color: #222; }
+.k { font-weight: bold; }
+.small { font-size: 7.6pt; }
+
+/* die badges */
+.die {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 7.5mm; height: 7.5mm; border: 1.4pt solid #000; border-radius: 1.4mm;
+  font-weight: 900; font-size: 13pt; line-height: 1;
+}
+.die.sm { width: 5mm; height: 5mm; font-size: 9pt; border-width: 1pt; border-radius: 1mm; }
+
+/* action list */
+.actions td { padding: 1.1mm 1.4mm; }
+.actions td.d { width: 11mm; text-align: center; vertical-align: middle; }
+.actions .group td { border-bottom: 1.2pt solid #000; }
+.actions .name { font-weight: bold; white-space: nowrap; }
+.tag { display: inline-block; font-size: 7pt; font-weight: bold; border: 0.6pt solid #000; padding: 0 1mm; margin-left: 1mm; text-transform: uppercase; }
+.tag.inv { background: #000; color: #fff; }
+
+/* fill-in roster */
+.roster { table-layout: fixed; }
+.roster td { height: 16.5mm; vertical-align: top; border: 0.4pt solid #999; }
+.roster td.who { font-weight: bold; width: 13mm; vertical-align: middle; }
+.boxes { display: flex; flex-wrap: wrap; gap: 1mm; }
+.boxes span { width: 4.2mm; height: 4.2mm; border: 0.9pt solid #000; display: inline-block; }
+.boxes span.spare { border-style: dashed; border-color: #777; }
+.mom { display: flex; gap: 1mm; }
+.mom span { width: 4.6mm; height: 4.6mm; border: 0.9pt solid #000; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 7pt; }
+
+/* shop */
+.shop { display: flex; align-items: center; gap: 2mm; margin: 1mm 0 2mm; }
+.slot { border: 1.2pt solid #000; width: 22mm; height: 14mm; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.slot b { font-size: 14pt; line-height: 1; }
+.slot span { font-size: 7pt; }
+.arrow { font-size: 12pt; }
+
+.fill { border-bottom: 0.6pt solid #000; display: inline-block; min-width: 40mm; height: 4mm; }
+.blank { border: 0.8pt dashed #000; height: 13mm; padding: 1mm 2mm; font-weight: bold; }
+
+.dense { font-size: 8pt; line-height: 1.22; }
+.dense th, .dense td { padding: 0.5mm 1.1mm; }
+.dense h2 { margin-top: 2.2mm; }
+.wl { font-size: 7.6pt; }
+.wl td:first-child { width: 46%; }
+.wl.kw td:first-child { width: 1%; white-space: nowrap; }
+.boons td:first-child { width: 33mm; }
+.boons td:nth-child(2) { width: 33mm; }
+.kwt td:first-child { width: 1%; white-space: nowrap; }

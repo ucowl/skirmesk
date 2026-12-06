@@ -1,0 +1,61 @@
+@page { size: A4 portrait; margin: 0; }
+
+* { box-sizing: border-box; }
+
+html { background: #ddd; }
+
+body {
+  margin: 0;
+  font-family: "Trade Winds", Impact, "Arial Black", sans-serif;
+}
+body.euro { --cw: 59mm; --ch: 90.5mm; }
+body.mtg { --cw: 63mm; --ch: 88mm; }
+
+.toolbar {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 3mm 6mm;
+  padding: 2.5mm 5mm;
+  background: #222; color: #fff;
+  font: 10pt "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.toolbar label { display: inline-flex; align-items: center; gap: 1.5mm; }
+.toolbar input[type=number] { width: 13mm; font: inherit; }
+.toolbar button { font: inherit; }
+.toolbar .info { color: #bbb; }
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  margin: 8mm auto;
+  background: #fff;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  break-after: page;
+}
+.page:last-child { break-after: auto; }
+
+@media print {
+  html { background: none; }
+  .toolbar { display: none; }
+  .page { margin: 0; height: 296mm; }
+}
+
+.cardgrid { position: relative; display: grid; grid-template-columns: repeat(3, var(--cw)); grid-auto-rows: var(--ch); }
+
+.card { position: relative; overflow: hidden; }
+.card img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.card .txt { position: absolute; left: 9%; right: 9%; top: 56.3%; bottom: 10.2%; overflow: hidden; color: #1e140a; line-height: 1.18; }
+.card .name { text-transform: uppercase; text-align: center; white-space: nowrap; overflow: hidden; line-height: 1.1; }
+.card .when { text-align: center; font-size: 0.8em; text-transform: uppercase; border-bottom: 0.5pt solid currentColor; padding-bottom: 0.6mm; margin: 0.3mm 0 1mm; }
+.card .back { font-size: 0.78em; margin-top: 1mm; opacity: 0.85; }
+.card.common .name, .card.common .when { color: #2b2620; }
+.card.gork .name, .card.gork .when { color: #b0141c; }
+.card.mork .name, .card.mork .when { color: #6a2797; }
+
+.cut { position: absolute; background: #000; }
+.cut.v { width: 0.2mm; height: 3mm; margin-left: -0.1mm; }
+.cut.v.top { top: -3.4mm; }
+.cut.v.bottom { bottom: -3.4mm; }
+.cut.h { height: 0.2mm; width: 3mm; margin-top: -0.1mm; }
+.cut.h.left { left: -3.4mm; }
+.cut.h.right { right: -3.4mm; }
